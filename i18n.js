@@ -89,7 +89,7 @@ window.I18N = {
     "about.gender.label": "GENDER",
     "about.gender.value": "FEMALE",
     "about.hometown.label": "HOMETOWN",
-    "about.hometown.value": "CHANGZHOU",
+    "about.hometown.value": "JIANGSU CHANGZHOU",
     "about.phone.label": "PHONE",
     "about.email.label": "EMAIL",
     "edu.title": "EDUCATION",
