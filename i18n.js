@@ -21,7 +21,7 @@ window.I18N = {
     "about.gender.label": "性别",
     "about.gender.value": "女",
     "about.hometown.label": "籍贯",
-    "about.hometown.value": "江苏常州",
+    "about.hometown.value": "常州",
     "about.phone.label": "电话",
     "about.email.label": "邮箱",
     "edu.title": "教育",
